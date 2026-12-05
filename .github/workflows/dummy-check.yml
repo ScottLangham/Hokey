@@ -8,4 +8,4 @@ jobs:
   dummy-check:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "failing on purpose (0069 test)"; exit 1
+      - run: sleep 90; echo "failing on purpose (0069 test)"; exit 1
