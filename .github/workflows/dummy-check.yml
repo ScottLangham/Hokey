@@ -1,6 +1,6 @@
 name: dummy-check
 
-# Test fixture for TheOwl: a no-op check.
+# Test fixture for TheOwl: a no-op check. On this pilot branch it fails (backlog 0101 test).
 on:
   pull_request:
 
@@ -8,4 +8,4 @@ jobs:
   dummy-check:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "no-op"
+      - run: exit 1
